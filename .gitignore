@@ -1,0 +1,23 @@
+# Archivos de Laravel que NO se suben
+**/vendor/
+**/node_modules/
+**/.env
+**/storage/*.key
+**/storage/framework/cache/**
+**/storage/framework/sessions/**
+**/storage/framework/testing/**
+**/storage/framework/views/**
+**/storage/logs/**
+**/bootstrap/cache/**
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
