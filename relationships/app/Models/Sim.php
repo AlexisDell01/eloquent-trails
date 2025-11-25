@@ -8,5 +8,4 @@ class Sim extends Model
 {
     protected $guarded=[];
 
-    
 }
