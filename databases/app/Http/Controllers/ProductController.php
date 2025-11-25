@@ -8,7 +8,7 @@ use App\Models\Product;
 
 class ProductController extends Controller
 {
-    public function index():View
+    public function index()
     {
         $products = Product::all();
         return view('product.index', compact('products'));
